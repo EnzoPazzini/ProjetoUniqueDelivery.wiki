@@ -5,7 +5,7 @@ Tenho 18 anos, ensino médio completo no Colégio Ser, ensino superior incomplet
 
 Nome: Luigi Romero Nestori
 
-Tenho 18 anos, completei o ensino médio em 2020 na escola Liceu de artes e Ofícios de São Paulo, entrei para a Universidade Presbiteriana Mackenzie em 2021, e atualmente estou no terceiro semestre do curso de Sistemas de Informações. Sempre tive bastante interesse em tudo que envolve tecnologia, no momento, procuro estágio na área.
+Tenho 18 anos, completei o ensino médio em 2020 na escola Liceu de artes e Ofícios de São Paulo, entrei para a Universidade Presbiteriana Mackenzie em 2021, e atualmente estou no terceiro semestre do curso de Sistemas de Informações. Sempre tive bastante interesse em tudo que envolve tecnologia, certo gral de familiaridade com python, java, javaScript, HTML5 e CSS, no momento, procuro estágio na área.
 
 Nome: Felipe Lamotte Mohacsi
 
