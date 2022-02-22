@@ -9,4 +9,6 @@ Tenho 18 anos, completei o ensino médio em 2020 na escola Liceu de artes e Ofí
 
 Nome: Felipe Lamotte Mohacsi
 
-Tenho 20 anos de idade, tenho o ensino médio completo na escola Granja Viana e estou cursando o terceiro semestre de Sistemas de informações na Universidade Presbiteriana Mackenzie
+Tenho 20 anos de idade, tenho o ensino médio completo na escola Granja Viana e estou cursando o terceiro semestre de Sistemas de informações na Universidade Presbiteriana Mackenzie. Tenho maior interesse na área de dados, como bancos de dados, no momento estou a procura de fazer estágios, nessa área. 
+
+
