@@ -1,4 +1,3 @@
-Currículo
 
 Nome: Enzo Pazzini Ferreira Maia
 
