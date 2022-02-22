@@ -9,4 +9,5 @@ Nome: Luigi Romero Nestori
 Tenho 18 anos, completei o ensino médio em 2020 na escola Liceu de artes e Ofícios de São Paulo, entrei para a faculdade presbiteriana Mackenzie em 2021, e atualmente estou no terceiro semestre do curso de Sistemas de Informações. 
 
 Nome: Felipe Lamotte Mohacsi
- tenho 20 anos de idade, tenho o ensino médio completo na escola Granja Viana e estou cursando o terceiro semestre de Sistemas de informações na Universidade Presbiteriana Mackenzie
+
+Tenho 20 anos de idade, tenho o ensino médio completo na escola Granja Viana e estou cursando o terceiro semestre de Sistemas de informações na Universidade Presbiteriana Mackenzie
