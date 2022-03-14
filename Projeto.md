@@ -1,1 +1,1 @@
-O tema do projeto será a entrega de objetos, utilizando um sistema o qual o cliente chama um motorista, entrega o objeto que deseja e este objeto será entregue no endereço solicitado.
+O tema do projeto será um sistema de delivery de objetos. Neste sistema o cliente especifica um endereço e objeto o qual deseja enviar para o mesmo, e o sistema achará o melhor motorista para fazer esta entrega. 
