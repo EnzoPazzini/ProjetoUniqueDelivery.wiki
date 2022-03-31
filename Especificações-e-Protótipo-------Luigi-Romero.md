@@ -1,0 +1,19 @@
+Aluno- Luigi Romero Nestori
+
+TIA - 32152922
+
+![image](https://user-images.githubusercontent.com/79451555/161098275-d087243a-b60c-4dc2-ba2f-5cef79c6d902.png)
+![image](https://user-images.githubusercontent.com/79451555/161098343-76eedade-1750-4bf6-999d-c9e3490a9003.png)
+![image](https://user-images.githubusercontent.com/79451555/161098449-986bec6b-93fa-4746-b374-bf8f19bd81ca.png)
+![image](https://user-images.githubusercontent.com/79451555/161098543-36157618-36be-4c8b-a9ec-2a2a9aebcd0e.png)
+
+Protótipo
+![image](https://user-images.githubusercontent.com/79451555/161099246-6905bd03-2e8c-4adc-b2a4-fdecce211aa2.png)
+![image](https://user-images.githubusercontent.com/79451555/161099484-511f2300-72e3-4b61-bead-c50a6f2b22d7.png)
+![image](https://user-images.githubusercontent.com/79451555/161099796-6f01711a-dbb1-4a2d-9576-ef8a69c71c94.png)
+![image](https://user-images.githubusercontent.com/79451555/161099860-64e64b34-1bb4-4dd3-9e5c-e4bc70e0cd79.png)
+![image](https://user-images.githubusercontent.com/79451555/161099909-1afe26f5-2d9d-45b9-bc96-d4d62966b728.png)
+
+
+
+
