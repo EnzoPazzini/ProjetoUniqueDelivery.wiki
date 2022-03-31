@@ -19,12 +19,15 @@ Protótipo - Fluxo principal
 
 Fluxos alternativos
 Especificação do produto
+
 ![image](https://user-images.githubusercontent.com/79451555/161100884-3d7ca1a9-db23-4a86-b8ed-2c329933447a.png)
 
 Dados incorretos
+
 ![image](https://user-images.githubusercontent.com/79451555/161101541-49c7ccc9-8a62-4ef7-b9d5-ec45a2b4af1d.png)
 
 Motorista cancelou
+
 ![image](https://user-images.githubusercontent.com/79451555/161102342-684182ae-3cd8-4cea-b672-17eea448838c.png)
 
 
