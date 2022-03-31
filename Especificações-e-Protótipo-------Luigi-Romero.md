@@ -7,7 +7,7 @@ TIA - 32152922
 ![image](https://user-images.githubusercontent.com/79451555/161098449-986bec6b-93fa-4746-b374-bf8f19bd81ca.png)
 ![image](https://user-images.githubusercontent.com/79451555/161098543-36157618-36be-4c8b-a9ec-2a2a9aebcd0e.png)
 
-Protótipo
+Protótipo - Fluxo principal
 
 
 ![image](https://user-images.githubusercontent.com/79451555/161099246-6905bd03-2e8c-4adc-b2a4-fdecce211aa2.png)
