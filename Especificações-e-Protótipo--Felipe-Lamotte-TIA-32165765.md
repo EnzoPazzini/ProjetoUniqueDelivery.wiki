@@ -56,7 +56,8 @@ Fluxo Alternativo Sistema offline:
 
 Fluxos alternativos Sistema fica offline no meio do pagamento:
 
-![image](https://user-images.githubusercontent.com/92047704/161137089-db071142-987f-443d-98e4-478b1b457489.png)
+![image](https://user-images.githubusercontent.com/92047704/161139599-d6f0745e-4ac9-4b3e-97aa-2f56a7b2afda.png)
+
 
 
 
