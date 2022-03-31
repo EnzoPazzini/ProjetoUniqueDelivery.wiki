@@ -17,7 +17,10 @@ Protótipo - Fluxo principal
 ![image](https://user-images.githubusercontent.com/79451555/161100158-3639d454-52e1-4e42-8d46-927794d706c2.png)
 
 
+
+
 Fluxos alternativos
+
 Especificação do produto
 
 ![image](https://user-images.githubusercontent.com/79451555/161100884-3d7ca1a9-db23-4a86-b8ed-2c329933447a.png)
