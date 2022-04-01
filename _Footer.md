@@ -1,27 +1,8 @@
-Caso de Uso – Realizar Entrega
- Aluno:Enzo Pazzini 
-TIA:32129424
- 
-Identificador
-UC002
-Nome
- Realizar Entrega
-Atores
- motorista
-Sumário
- Fazer com que o motorista realize a entrega para o destinatário.
-Complexidade
- Alta
-Regras de Negócio
- RN1
-Pré-condições
- Estar cadastrado na plataforma, apresentar documentos necessários(como carteira de motorista,documentações do veículo, entre outros)  e apresentar veículo 
-Pós-condição
- Aceitar entrega,retirar o produto e realizar a entrega
-Pontos de Inclusão
- Não Apresenta pontos de inclusão
-Pontos de Extensão
- Não Apresenta pontos de inclusão
+
+![image](https://user-images.githubusercontent.com/100202219/161174763-4c92da4e-05c4-4ded-9771-dde2881599ac.png)
+![image](https://user-images.githubusercontent.com/100202219/161174773-acfaed76-51ee-4e1b-901a-e3dad6375c99.png)
+![image](https://user-images.githubusercontent.com/100202219/161174790-32646cd6-1ee3-4fe9-a077-59b07fcb6c5e.png)
+
 
  
 
