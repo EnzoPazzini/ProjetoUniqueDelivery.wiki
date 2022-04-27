@@ -1,3 +1,3 @@
 CASO DE USO
 
-![image](https://user-images.githubusercontent.com/79451555/163894992-6f093ff2-abf4-454c-9eb5-4d345f1b9585.png)
+![image](https://user-images.githubusercontent.com/79451555/165418788-f5f8d5a9-0e6f-437b-bfef-e1b1ea60ce88.png)
