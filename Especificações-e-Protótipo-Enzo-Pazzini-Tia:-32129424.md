@@ -13,7 +13,7 @@ Protótipos:
 
 ![image](https://user-images.githubusercontent.com/100202219/161175551-c4ba1714-3335-49d7-95e2-4e347c3ea46b.png)
 ![image](https://user-images.githubusercontent.com/100202219/161175672-0439e72b-117a-433a-ae0a-c6b862ba8ea8.png)
-![image](https://user-images.githubusercontent.com/100202219/161176290-9a9a2c3b-eccd-48b7-878b-207f2f5ab8ba.png)
+
 
 
 
