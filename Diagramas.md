@@ -6,7 +6,7 @@ DIAGRAMA DE ATIVIDADES
 ![image](https://user-images.githubusercontent.com/79451555/160725101-290fe062-70a9-4e15-8e3e-9799bc6251c4.png)
 
 DIAGRAMA DE SEQUÊNCIA
-![image](https://user-images.githubusercontent.com/79451555/166072595-a33fac65-18c4-4c81-b0e4-8c3662198bcf.png)
+![image](https://user-images.githubusercontent.com/79451555/166072624-d8181c51-6422-4b73-bd9b-a9a0bb59821e.png)
 
 
 
