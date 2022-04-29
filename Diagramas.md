@@ -1,5 +1,5 @@
 DIAGRAMA DE CLASSES
-![image](https://user-images.githubusercontent.com/79451555/166072972-752fb631-0cc7-4977-ba63-ddb97e1c1919.png)
+![image](https://user-images.githubusercontent.com/79451555/166073164-ea1ec428-1346-4a57-9f8c-c26f355a8785.png)
 
 
 DIAGRAMA DE ATIVIDADES
