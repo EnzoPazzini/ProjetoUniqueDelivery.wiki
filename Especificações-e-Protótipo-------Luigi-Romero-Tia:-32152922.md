@@ -2,7 +2,7 @@ Aluno- Luigi Romero Nestori
 
 TIA - 32152922
 
-![image](https://user-images.githubusercontent.com/79451555/166081714-e938e13e-a95a-4f7a-b777-c4e402aee332.png)
+![image](https://user-images.githubusercontent.com/79451555/166090860-f94146d0-e267-40d7-bbe1-572bc4b6f05d.png)
 ![image](https://user-images.githubusercontent.com/79451555/166087499-05d44c72-4e7d-4c18-957a-bc8586b8395d.png)
 ![image](https://user-images.githubusercontent.com/79451555/166081736-8a3c3571-d1ca-42a3-93b5-11a98ed2d43d.png)
 ![image](https://user-images.githubusercontent.com/79451555/166081752-2202644e-7700-4966-9024-7d8d867aff46.png)
