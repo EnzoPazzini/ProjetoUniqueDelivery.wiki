@@ -8,5 +8,9 @@ DIAGRAMA DE ATIVIDADES
 DIAGRAMA DE SEQUÊNCIA
 ![image](https://user-images.githubusercontent.com/79451555/166072624-d8181c51-6422-4b73-bd9b-a9a0bb59821e.png)
 
+DIAGRAMA DE SEQUÊNCIA CASO DE USO-MOTORISTA
+![image](https://user-images.githubusercontent.com/100202219/166083256-e6b73385-8955-4dd2-ba24-8807fef2204b.png)
+
+
 
 
