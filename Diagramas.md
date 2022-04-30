@@ -12,8 +12,8 @@ DIAGRAMA DE SEQUÊNCIA CASO DE USO-MOTORISTA(FEITO POR ENZO PAZZINI FERREIRA MAI
 ![image](https://user-images.githubusercontent.com/100202219/166084619-034af3a1-6089-4a7a-b3bd-048130855435.png)
 
 
-DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO
-![image](https://user-images.githubusercontent.com/79451555/166084188-ac71a04d-fb2f-40f7-91a8-0a27e10523c5.png)
+DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO - Luigi Romero Nestori
+![image](https://user-images.githubusercontent.com/79451555/166087523-9eb34aa3-bc26-45ae-b099-f7560e80efc4.png)
 
 
 
