@@ -11,6 +11,10 @@ DIAGRAMA DE SEQUÊNCIA
 DIAGRAMA DE SEQUÊNCIA CASO DE USO-MOTORISTA
 ![image](https://user-images.githubusercontent.com/100202219/166083256-e6b73385-8955-4dd2-ba24-8807fef2204b.png)
 
+DIAGRAMA DE SEQUÊNCIA CASO DE USO FAZER PEDIDO
+![image](https://user-images.githubusercontent.com/79451555/166084188-ac71a04d-fb2f-40f7-91a8-0a27e10523c5.png)
+
+
 
 
 
