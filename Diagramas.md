@@ -16,6 +16,11 @@ DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO - Luigi Romero Nestori Tia 32
 ![image](https://user-images.githubusercontent.com/79451555/166090798-5433fa74-520e-48de-9da2-1266071c6db3.png)
 
 
+DIAGRAMA DE SEQUÊNCIA CASO DE USO RECEBER PEDIDO - Felipe Lamotte Mohacsi TIA:32165765
+![image](https://user-images.githubusercontent.com/92047704/166983724-5cf0efcb-138b-4221-9885-6e180bacaabe.png)
+
+
+
 
 
 
