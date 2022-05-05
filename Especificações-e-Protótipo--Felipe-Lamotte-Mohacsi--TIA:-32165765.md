@@ -25,8 +25,6 @@ Regras de negócio:
 ![image](https://user-images.githubusercontent.com/92047704/166086598-70c33e09-f2a7-4613-9aed-63200cb33898.png)
 
 
-Diagrama de sequencia:
 
-![image](https://user-images.githubusercontent.com/92047704/166086673-8f27fc3a-9ab7-462d-a4dd-4970f7edb7a1.png)
 
 
