@@ -13,7 +13,7 @@ DIAGRAMA DE SEQUÊNCIA CASO DE USO-MOTORISTA(FEITO POR ENZO PAZZINI FERREIRA MAI
 
 
 DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO - Luigi Romero Nestori Tia 32152922
-![image](https://user-images.githubusercontent.com/79451555/166090798-5433fa74-520e-48de-9da2-1266071c6db3.png)
+![image](https://user-images.githubusercontent.com/79451555/167156087-38ed9cbc-855b-4ba2-b0e5-e21e6bd22419.png)
 
 
 DIAGRAMA DE SEQUÊNCIA CASO DE USO RECEBER PEDIDO - Felipe Lamotte Mohacsi TIA:32165765
