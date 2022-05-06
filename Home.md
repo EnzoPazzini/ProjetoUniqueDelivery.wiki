@@ -1,1 +1,1 @@
-Welcome to the ProjetoUniqueDelivery wiki!
+O tema do projeto será um sistema de delivery de objetos. Neste sistema o cliente especifica um endereço e objeto o qual deseja enviar para o mesmo, e o sistema achará o melhor motorista para fazer esta entrega.
