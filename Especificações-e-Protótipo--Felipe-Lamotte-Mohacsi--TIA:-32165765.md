@@ -16,6 +16,7 @@ Fluxo Alternativo:
 
 
 Fluxo Alternativo:
+
 ![image](https://user-images.githubusercontent.com/92047704/166086563-3487ad4c-cab7-4279-91d0-0380c6905e2e.png)
 
 
