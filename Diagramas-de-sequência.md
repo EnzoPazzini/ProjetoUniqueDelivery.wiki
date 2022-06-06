@@ -1,5 +1,6 @@
 DIAGRAMA DE SEQUÊNCIA CASO DE USO ACEITAR CORRIDA - ENZO PAZZINI FERREIRA MAIA TIA :32129424
-![image](https://user-images.githubusercontent.com/100202219/166084619-034af3a1-6089-4a7a-b3bd-048130855435.png)
+![image](https://user-images.githubusercontent.com/100202219/172226281-bcfdc21f-6a9b-4e35-a4d8-8953d2c28179.png)
+
 
 
 DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO - Luigi Romero Nestori Tia 32152922
