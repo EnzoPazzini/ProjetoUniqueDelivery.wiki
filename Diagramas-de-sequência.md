@@ -8,4 +8,4 @@ DIAGRAMA DE SEQUÊNCIA CASO DE USO REALIZAR PEDIDO - Luigi Romero Nestori Tia 32
 
 
 DIAGRAMA DE SEQUÊNCIA CASO DE USO RECEBER PAGAMENTO - Felipe Lamotte Mohacsi TIA:32165765
-![image](https://user-images.githubusercontent.com/92047704/166983724-5cf0efcb-138b-4221-9885-6e180bacaabe.png)
+![Diagrama de sequencia](https://user-images.githubusercontent.com/92047704/172246190-73a47fec-4863-46d9-946b-6523bade3ec7.jpg)
