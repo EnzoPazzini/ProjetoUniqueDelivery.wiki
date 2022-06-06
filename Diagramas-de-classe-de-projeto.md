@@ -8,7 +8,8 @@ Felipe Lamotte Mohacsi TIA: 32165765 - Receber pagamento
 
 Enzo Pazzini Ferreira Maia TIA:32129424 - Aceitar corrida
 
-![DiagramaClasse](https://user-images.githubusercontent.com/100202219/167199765-1a5b6534-af0d-4c60-9860-43c5f68a4937.png)
+![Captura de Tela 2022-06-06 às 17 02 01](https://user-images.githubusercontent.com/100202219/172238815-0a77e4d3-284a-4edb-bbd1-0816063cdc23.png)
+
 
 
 
